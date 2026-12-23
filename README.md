@@ -2,7 +2,9 @@
 
 ## Project Overview
 
-A Retrieval-Augmented Generation (RAG) project designed to retrieve relevant information from documents and generate context-aware responses using a Large Language Model.
+A Retrieval-Augmented Generation (RAG) project designed to retrieve relevant information from documents and generate context-aware responses using a Large Language Model (LLM).
+
+The project aims to implement document loading, text preprocessing, embedding generation, vector storage, similarity search and context-aware response generation.
 
 ## Technologies Used
 
@@ -11,7 +13,9 @@ A Retrieval-Augmented Generation (RAG) project designed to retrieve relevant inf
 - LangChain Community
 - ChromaDB
 - Sentence Transformers
+- VS Code
 - Git and GitHub
+- Python Virtual Environment
 
 ## Project Structure
 
@@ -33,6 +37,7 @@ RAG-Pipeline/
 |   `-- rag_pipeline.py
 |-- app.py
 |-- explore_structure.py
+|-- project_task_day3.py
 |-- requirements.txt
 |-- .env.example
 |-- .gitignore
@@ -57,7 +62,10 @@ RAG-Pipeline/
 
 `app.py` is the main application entry point. Currently, it verifies the successful installation of LangChain and ChromaDB.
 
-`explore_structure.py` is a utility script for exploring the project directory.
+### Utility Scripts
+
+- `explore_structure.py` — Explores the project directory and identifies Python modules.
+- `project_task_day3.py` — Examines project imports and displays the planned RAG data flow.
 
 ## Key Python Modules
 
@@ -116,23 +124,269 @@ ChromaDB ready
 & "$env:USERPROFILE\rag_env\Scripts\python.exe" explore_structure.py
 ```
 
+## Explore Project Data Flow
+
+```powershell
+& "$env:USERPROFILE\rag_env\Scripts\python.exe" project_task_day3.py
+```
+
+## RAG Pipeline Data Flow
+
+Retrieval-Augmented Generation combines information retrieval with Large Language Model generation to produce responses based on relevant external documents.
+
+The planned pipeline consists of two major stages:
+
+1. Document indexing and storage.
+2. Query retrieval and response generation.
+
+### Input
+
+The planned application accepts:
+
+- Documents such as PDF and TXT files.
+- Text extracted from documents.
+- Natural language queries entered by users.
+
+### Processing and Transformation
+
+| Processing Stage | Module | Input | Output |
+|---|---|---|---|
+| Document loading | document_loader.py | Documents | Extracted text |
+| Text splitting | text_splitter.py | Extracted text | Text chunks |
+| Embedding generation | embeddings.py | Text chunks | Numerical vectors |
+| Vector storage | vector_store.py | Vectors and text chunks | Stored vector records |
+| Information retrieval | retriever.py | User query | Relevant text chunks |
+| Response generation | rag_pipeline.py | Query and retrieved context | Generated response |
+
+### ASCII Data Flow Diagram
+
+#### Stage 1: Document Indexing
+
+```text
+        +-----------------------+
+        |    Input Documents    |
+        |      PDF / TXT        |
+        +-----------+-----------+
+                    |
+                    v
+        +-----------------------+
+        |  document_loader.py   |
+        +-----------+-----------+
+                    |
+                    v
+        +-----------------------+
+        |    Extracted Text     |
+        +-----------+-----------+
+                    |
+                    v
+        +-----------------------+
+        |   text_splitter.py    |
+        +-----------+-----------+
+                    |
+                    v
+        +-----------------------+
+        |      Text Chunks      |
+        +-----------+-----------+
+                    |
+                    v
+        +-----------------------+
+        |     embeddings.py     |
+        +-----------+-----------+
+                    |
+                    v
+        +-----------------------+
+        |   Numerical Vectors   |
+        +-----------+-----------+
+                    |
+                    v
+        +-----------------------+
+        |    vector_store.py    |
+        +-----------+-----------+
+                    |
+                    v
+        +-----------------------+
+        |       ChromaDB        |
+        |    Vector Database    |
+        +-----------------------+
+```
+
+#### Stage 2: Retrieval and Generation
+
+```text
+        +-----------------------+
+        |      User Query       |
+        +-----------+-----------+
+                    |
+                    v
+        +-----------------------+
+        |    Query Embedding    |
+        +-----------+-----------+
+                    |
+                    v
+        +-----------------------+
+        |     retriever.py      | <--- [ChromaDB]
+        |     Vector Search     |
+        +-----------+-----------+
+                    |
+                    v
+        +-----------------------+
+        | Relevant Text Chunks  |
+        +-----------+-----------+
+                    |
+                    v
+        +-----------------------+
+        |    rag_pipeline.py    | <--- [User Query]
+        +-----------+-----------+
+                    |
+                    v
+        +-----------------------+
+        | Large Language Model  |
+        |     LLM Synthesis     |
+        +-----------+-----------+
+                    |
+                    v
+        +-----------------------+
+        |  Context-Aware Answer |
+        +-----------------------+
+```
+
+### Core RAG Concepts
+
+#### 1. Embedding
+
+Embedding is the process of converting text into numerical vectors that represent its semantic meaning.
+
+Sentence Transformers will be used to generate embeddings for document chunks and user queries.
+
+#### 2. Vector Search
+
+Vector search identifies relevant document chunks by comparing the numerical representation of a user query with stored document embeddings.
+
+ChromaDB will be used to store embeddings and perform similarity searches.
+
+#### 3. LLM Synthesis
+
+LLM synthesis combines the original user query with relevant retrieved document chunks to generate a meaningful and context-aware response.
+
+LangChain will be used to coordinate the retrieval and generation workflow.
+
+## Arrays and Data Structures
+
+The planned RAG pipeline uses different data structures to represent and process information.
+
+| Data Structure | Purpose |
+|---|---|
+| String | Represents document content and user queries. |
+| List | Stores collections of documents and text chunks. |
+| Array | Represents numerical embedding vectors. |
+| 2D Array | Represents multiple document embedding vectors. |
+| Dictionary | Stores document metadata such as source and page number. |
+
+### Example: Document Text
+
+```python
+text = "Machine learning is a subset of artificial intelligence."
+```
+
+### Example: Text Chunks
+
+```python
+chunks = [
+    "Machine learning is a subset",
+    "of artificial intelligence."
+]
+```
+
+### Example: Embedding Vectors
+
+```python
+embeddings = [
+    [0.12, 0.45, 0.78, 0.32],
+    [0.34, 0.67, 0.21, 0.89]
+]
+```
+
+The numerical vectors above are illustrative examples, not actual embedding model outputs.
+
+### Example: Document Metadata
+
+```python
+metadata = {
+    "source": "machine_learning.pdf",
+    "page": 1,
+    "chunk_id": 0
+}
+```
+
+## Expected Output
+
+The completed RAG application is expected to produce:
+
+- Relevant document chunks based on user queries.
+- Context-aware natural language responses.
+- Answers generated using retrieved document information.
+
+### Example
+
+```text
+Input:
+What is machine learning?
+
+Retrieved Context:
+Machine learning is a subset of artificial intelligence
+that enables systems to learn from data.
+
+Expected Output:
+Machine learning is a branch of artificial intelligence
+that allows computers to learn patterns from data and
+make predictions or decisions.
+```
+
+This is an illustrative example of the expected application behaviour.
+
 ## Project Progress
 
 ### Week 1 - Day 1: Project Setup
 
+**Status:** Completed
+
 - Created the project directory structure.
 - Configured the Python 3.12 virtual environment.
 - Installed required dependencies.
+- Resolved Python version and dependency compatibility issues.
 - Verified LangChain and ChromaDB imports.
+- Documented project setup and installation instructions.
+- Initialized the Git repository.
 
 ### Week 1 - Day 2: Codebase Exploration
 
+**Status:** Completed
+
 - Listed all top-level project directories.
 - Identified the main application entry point.
-- Identified key Python modules and their responsibilities.
+- Understood Python functions and modules.
+- Identified key Python modules and their intended responsibilities.
 - Examined configuration and environment files.
 - Documented the project structure in README.md.
+- Committed and pushed the updated documentation to GitHub.
+
+### Week 1 - Day 3: Data Flow Mapping
+
+**Status:** In Progress
+
+- Identified planned application inputs.
+- Mapped document processing and transformation stages.
+- Identified expected application outputs.
+- Understood arrays and data structures used in RAG.
+- Documented embedding generation and vector search.
+- Understood the role of LLM synthesis.
+- Created ASCII data flow diagrams.
+- Documented the planned RAG pipeline architecture.
 
 ## Current Status
 
-Project initialization and codebase exploration are complete. The RAG pipeline implementation is planned for subsequent development.
+Project initialization, environment setup and codebase exploration are complete.
+
+The planned RAG data flow, processing stages, data structures and core retrieval-augmented generation concepts have been documented.
+
+The core RAG modules are currently placeholders. Document loading, text splitting, embedding generation, vector storage, information retrieval and LLM-based response generation will be implemented during subsequent development.
