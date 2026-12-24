@@ -383,10 +383,21 @@ This is an illustrative example of the expected application behaviour.
 - Created ASCII data flow diagrams.
 - Documented the planned RAG pipeline architecture.
 
+### Week 1 - Day 4: Sample Data Loading
+
+**Status:** Data loading completed; screenshot and Git submission pending confirmation.
+
+- Prepared a 15-row AI/ML FAQ knowledge base in CSV format.
+- Loaded the dataset successfully using Pandas.
+- Inspected the dataset shape, column names and data types.
+- Displayed the first five rows in the terminal.
+- Verified that all four columns contain zero missing values.
+- Resolved the Python interpreter mismatch.
+
 ## Current Status
 
-Project initialization, environment setup and codebase exploration are complete.
+Project initialization, environment setup, codebase exploration and planned data flow documentation are complete. The sample CSV dataset has been successfully loaded and inspected using Pandas in a standalone utility script.
 
-The planned RAG data flow, processing stages, data structures and core retrieval-augmented generation concepts have been documented.
+The core RAG modules remain placeholders. Integration of document loading into the RAG pipeline, text splitting, embedding generation, vector storage, retrieval and LLM-based response generation are planned for subsequent development.
 
-The core RAG modules are currently placeholders. Document loading, text splitting, embedding generation, vector storage, information retrieval and LLM-based response generation will be implemented during subsequent development.
+Day 4 screenshot and Git submission remain to be confirmed. An externally sourced knowledge base may be required if the internship does not accept manually curated sample data.
