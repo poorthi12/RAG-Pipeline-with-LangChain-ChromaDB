@@ -394,10 +394,22 @@ This is an illustrative example of the expected application behaviour.
 - Verified that all four columns contain zero missing values.
 - Resolved the Python interpreter mismatch.
 
+### week 1 - Day 5: First Output using LangGraph
+- Installed and configured LangGraph.
+- Defined shared agent state using TypedDict.
+- Implemented three functional nodes using StateGraph.
+- Connected dataset loading, information retrieval and response preparation nodes.
+- Successfully loaded 15 records from the sample AI/ML knowledge base.
+- Displayed the state at each execution step.
+- Retrieved an exact matching question with a similarity score of 1.0.
+- Produced the first stateful workflow output.
+- Saved execution results to results/week1_results.csv.
+- Resolved the Python interpreter mismatch.
+
 ## Current Status
 
-Project initialization, environment setup, codebase exploration and planned data flow documentation are complete. The sample CSV dataset has been successfully loaded and inspected using Pandas in a standalone utility script.
+Week 1 environment setup, codebase exploration, data flow mapping, sample dataset loading and first LangGraph workflow execution are complete.
 
-The core RAG modules remain placeholders. Integration of document loading into the RAG pipeline, text splitting, embedding generation, vector storage, retrieval and LLM-based response generation are planned for subsequent development.
+The project successfully executes a three-node stateful workflow and produces a visible response using the loaded dataset.
 
-Day 4 screenshot and Git submission remain to be confirmed. An externally sourced knowledge base may be required if the internship does not accept manually curated sample data.
+Further development will focus on semantic embeddings, ChromaDB vector storage, LLM-based response generation, experiment tracking and evaluation.
