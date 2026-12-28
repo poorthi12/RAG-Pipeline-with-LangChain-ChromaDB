@@ -406,10 +406,24 @@ This is an illustrative example of the expected application behaviour.
 - Saved execution results to results/week1_results.csv.
 - Resolved the Python interpreter mismatch.
 
+### Week 2 - Day 1: Exploratory Data Analysis
+
+- Loaded and analyzed the sample dataset using Pandas.
+- Generated descriptive statistics for 15 records.
+- Verified that all columns contain zero missing values.
+- Extracted question and answer lengths and word counts.
+- Visualized text feature distributions using histograms.
+- Analyzed feature correlations using a heatmap.
+- Saved EDA visualizations and documented observations.
+- Resolved the Python kernel and interpreter mismatch.  
+
 ## Current Status
 
-Week 1 environment setup, codebase exploration, data flow mapping, sample dataset loading and first LangGraph workflow execution are complete.
+Week 1 tasks are complete, including the first LangGraph
+stateful workflow execution.
 
-The project successfully executes a three-node stateful workflow and produces a visible response using the loaded dataset.
+Week 2 has started with exploratory data analysis,
+feature extraction and dataset visualization.
 
-Further development will focus on semantic embeddings, ChromaDB vector storage, LLM-based response generation, experiment tracking and evaluation.
+Further development will focus on semantic embeddings,
+vector storage, retrieval and LLM-based response generation.
