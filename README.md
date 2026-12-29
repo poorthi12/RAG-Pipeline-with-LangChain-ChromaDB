@@ -417,6 +417,15 @@ This is an illustrative example of the expected application behaviour.
 - Saved EDA visualizations and documented observations.
 - Resolved the Python kernel and interpreter mismatch.  
 
+### Week 2 - Day 2: Missing Data Handling
+
+- Identified missing values and calculated missing percentages.
+- Implemented median and mode imputation strategies.
+- Checked columns exceeding 40% missing values.
+- Verified zero missing values using an assertion.
+- Saved the validated dataset to data/cleaned_dataset.csv.
+- Retained all 15 records and 4 columns without modification.
+
 ## Current Status
 
 Week 1 tasks are complete, including the first LangGraph
