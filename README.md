@@ -426,13 +426,18 @@ This is an illustrative example of the expected application behaviour.
 - Saved the validated dataset to data/cleaned_dataset.csv.
 - Retained all 15 records and 4 columns without modification.
 
+### Week 2 - Day 3: Feature Engineering
+
+- Reviewed existing dataset columns.
+- Created four text-based features.
+- Calculated word counts, text length and length ratio.
+- Analyzed engineered feature distributions and correlations.
+- Validated the dataset with zero missing values.
+- Saved the engineered dataset with 15 records and 8 columns.
+
 ## Current Status
 
-Week 1 tasks are complete, including the first LangGraph
-stateful workflow execution.
-
-Week 2 has started with exploratory data analysis,
-feature extraction and dataset visualization.
-
-Further development will focus on semantic embeddings,
-vector storage, retrieval and LLM-based response generation.
+- Week 1 tasks completed, including project setup, dataset loading and LangGraph stateful workflow execution.
+- Week 2 completed exploratory data analysis, missing data handling and feature engineering through Day 3.
+- Created four new text-based features and validated the engineered dataset with 15 records and 8 columns.
+- Further development will focus on semantic embeddings, vector storage, retrieval and LLM response generation.
