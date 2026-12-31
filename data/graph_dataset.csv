@@ -1,0 +1,6 @@
+edge_id,source_node,target_node,condition,description
+1,START,research,always,Initialize the research workflow
+2,research,summarise,always,Prepare summary from research findings
+3,summarise,critique,always,Review the generated summary
+4,critique,summarise,needs_revision,Revise summary based on feedback
+5,critique,END,approved,Return the approved summary
