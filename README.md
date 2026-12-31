@@ -435,9 +435,19 @@ This is an illustrative example of the expected application behaviour.
 - Validated the dataset with zero missing values.
 - Saved the engineered dataset with 15 records and 8 columns.
 
+### Week 2 - Day 4: Feature Scaling
+
+- Identified four numerical features for scaling.
+- Excluded the ID column from scaling.
+- Applied StandardScaler to the engineered features.
+- Verified zero mean and unit population standard deviation.
+- Compared feature distributions before and after scaling.
+- Saved the fitted scaler to models/scaler.pkl.
+- Saved the validated scaled dataset with 15 records and 8 columns.
+
 ## Current Status
 
 - Week 1 tasks completed, including project setup, dataset loading and LangGraph stateful workflow execution.
-- Week 2 completed exploratory data analysis, missing data handling and feature engineering through Day 3.
-- Created four new text-based features and validated the engineered dataset with 15 records and 8 columns.
+- Week 2 completed EDA, missing data handling, feature engineering and feature scaling through Day 4.
+- Standardized four numerical features and saved the fitted scaler for future model integration.
 - Further development will focus on semantic embeddings, vector storage, retrieval and LLM response generation.

@@ -1,0 +1,68 @@
+(venv_old) PS C:\Users\poorn\OneDrive\Desktop\RAG-Pipeline> & "$env:USERPROFILE\rag_env\Scripts\python.exe" week2_feature_scaling.py
+=== Feature Scaling ===
+
+Original dataset shape: (15, 8)
+
+Selected features:
+['question_word_count', 'answer_word_count', 'answer_question_ratio', 'question_length']
+
+Before scaling:
+       question_word_count  answer_word_count  answer_question_ratio  question_length
+count            15.000000          15.000000              15.000000        15.000000
+mean              3.666667           8.866667               2.486667        23.133333
+std               0.617213           2.030717               0.765766         6.220550
+min               3.000000           5.000000               1.666667        12.000000
+25%               3.000000           7.500000               1.900000        19.500000
+50%               4.000000           9.000000               2.250000        22.000000
+75%               4.000000          10.000000               3.000000        26.500000
+max               5.000000          13.000000               4.333333        36.000000
+
+Feature variance:
+question_word_count       0.380952
+answer_word_count         4.123810
+answer_question_ratio     0.586397
+question_length          38.695238
+dtype: float64
+
+After scaling:
+       question_word_count  answer_word_count  answer_question_ratio  question_length
+count         1.500000e+01       1.500000e+01           1.500000e+01     1.500000e+01
+mean          2.664535e-16      -2.368476e-16           4.144833e-16     7.401487e-17
+std           1.035098e+00       1.035098e+00           1.035098e+00     1.035098e+00
+min          -1.118034e+00      -1.970920e+00          -1.108408e+00    -1.852585e+00
+25%          -1.118034e+00      -6.966184e-01          -7.930074e-01    -6.045860e-01
+50%           5.590170e-01       6.796277e-02          -3.199064e-01    -1.885865e-01
+75%           5.590170e-01       5.776835e-01           6.938814e-01     5.602127e-01
+max           2.236068e+00       2.106846e+00           2.496171e+00     2.141011e+00
+
+Mean after scaling:
+question_word_count      0.0
+answer_word_count       -0.0
+answer_question_ratio    0.0
+question_length          0.0
+dtype: float64
+
+Standard deviation after scaling:
+question_word_count      1.0
+answer_word_count        1.0
+answer_question_ratio    1.0
+question_length          1.0
+dtype: float64
+
+First 5 scaled records:
+   question_word_count  answer_word_count  answer_question_ratio  question_length
+0             0.559017           1.597125               0.693881         1.475412
+1             0.559017           0.067963              -0.319906         0.310613
+2             0.559017          -0.951479              -0.995765         0.809812
+3             0.559017          -0.951479              -0.995765         1.142612
+4             0.559017           0.577684               0.018023        -0.188586
+
+Validation passed!
+
+Final dataset shape: (15, 8)
+
+Files saved successfully:
+models/scaler.pkl
+data/scaled_dataset.csv
+docs/scaling_comparison.png
+(venv_old) PS C:\Users\poorn\OneDrive\Desktop\RAG-Pipeline> 
