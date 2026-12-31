@@ -435,19 +435,9 @@ This is an illustrative example of the expected application behaviour.
 - Validated the dataset with zero missing values.
 - Saved the engineered dataset with 15 records and 8 columns.
 
-### Week 2 - Day 4: LangGraph Sample Data Loading
-
-- Created a multi-step reasoning graph dataset.
-- Defined research, summarise and critique nodes.
-- Defined conditional routing and revision transitions.
-- Loaded the graph dataset using Pandas.
-- Inspected dataset shape, columns and data types.
-- Displayed the first five rows and graph transitions.
-- Validated the dataset with zero missing values.
-
 ## Current Status
 
 - Week 1 tasks completed, including project setup, dataset loading and LangGraph stateful workflow execution.
-- Week 2 completed EDA, missing data handling, feature engineering and graph dataset loading through Day 4.
-- Created and validated a multi-step reasoning graph dataset with 5 nodes and 5 edges.
-- Further development will focus on conditional routing implementation, persistent state, semantic retrieval and LLM response generation.
+- Week 2 completed exploratory data analysis, missing data handling and feature engineering through Day 3.
+- Created four new text-based features and validated the engineered dataset with 15 records and 8 columns.
+- Further development will focus on semantic embeddings, vector storage, retrieval and LLM response generation.
