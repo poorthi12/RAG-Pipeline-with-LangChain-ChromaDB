@@ -1,0 +1,16 @@
+id,category,question,answer,question_word_count,answer_word_count,answer_question_ratio,question_length
+1,AI,What is artificial intelligence?,Artificial intelligence enables machines to perform tasks that normally require human intelligence.,0.5590169943749477,1.597125015171874,0.693881442342172,1.475411730184605
+2,ML,What is machine learning?,Machine learning enables computers to learn patterns from data.,0.5590169943749477,0.06796276660305824,-0.3199063792616501,0.31061299582833796
+3,ML,What is supervised learning?,Supervised learning trains models using labelled data.,0.5590169943749477,-0.951478732442819,-0.9957649269975315,0.8098124534095953
+4,ML,What is unsupervised learning?,Unsupervised learning discovers patterns in unlabelled data.,0.5590169943749477,-0.951478732442819,-0.9957649269975315,1.1426120917971003
+5,DL,What is deep learning?,Deep learning uses multilayer neural networks to learn complex patterns.,0.5590169943749477,0.5776835161259969,0.018022894606290585,-0.18858646175291935
+6,NLP,What is natural language processing?,NLP enables computers to understand and process human language.,2.23606797749979,0.06796276660305824,-0.9281790722239432,2.141011006959615
+7,RAG,What is RAG?,Retrieval augmented generation combines information retrieval with language model generation.,-1.1180339887498945,0.5776835161259969,1.1444538074994264,-1.8525846536904438
+8,RAG,What is an embedding?,An embedding is a numerical vector representing information.,0.5590169943749477,-0.4417579829198804,-0.6578356531295908,-0.3549862809466718
+9,RAG,What is vector search?,Vector search retrieves relevant information by comparing numerical vectors.,0.5590169943749477,0.06796276660305824,-0.3199063792616501,-0.18858646175291935
+10,Database,What is ChromaDB?,ChromaDB is a database designed for storing and retrieving embeddings.,-1.1180339887498945,0.5776835161259969,1.1444538074994264,-1.0205855577216816
+11,Framework,What is LangChain?,LangChain is a framework for developing language model applications.,-1.1180339887498945,0.06796276660305824,0.693881442342172,-0.8541857385279291
+12,RAG,What is text chunking?,Text chunking divides large documents into smaller segments.,0.5590169943749477,-0.4417579829198804,-0.6578356531295908,-0.18858646175291935
+13,ML,What is classification?,Classification predicts discrete categories from input data.,-1.1180339887498945,-0.951478732442819,-0.20726328797233634,-0.022186642559166914
+14,ML,What is regression?,Regression predicts continuous numerical values.,-1.1180339887498945,-1.9709202314886962,-1.108408018286845,-0.6877859193341767
+15,ML,What is overfitting?,Overfitting occurs when a model learns training data too closely and generalizes poorly.,-1.1180339887498945,2.1068457646948127,2.4961709029711887,-0.5213861001404243
