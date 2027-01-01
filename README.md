@@ -445,9 +445,20 @@ This is an illustrative example of the expected application behaviour.
 - Saved the fitted scaler to models/scaler.pkl.
 - Saved the validated scaled dataset with 15 records and 8 columns.
 
+### Week 2 - Day 5: End-to-End Data Pipeline
+
+- Created a reusable preprocess() function.
+- Integrated missing data handling and feature engineering.
+- Applied StandardScaler to numerical features.
+- Implemented training and inference preprocessing modes.
+- Returned processed features and an optional target.
+- Verified consistent training and inference outputs.
+- Successfully executed the pipeline with zero errors.
+
 ## Current Status
 
 - Week 1 tasks completed, including project setup, dataset loading and LangGraph stateful workflow execution.
-- Week 2 completed EDA, missing data handling, feature engineering and feature scaling through Day 4.
-- Standardized four numerical features and saved the fitted scaler for future model integration.
+- Week 2 tasks completed, including EDA, missing data handling, feature engineering and feature scaling.
+- Implemented and validated an end-to-end preprocessing pipeline.
+- Saved the fitted scaler for consistent future preprocessing.
 - Further development will focus on semantic embeddings, vector storage, retrieval and LLM response generation.
